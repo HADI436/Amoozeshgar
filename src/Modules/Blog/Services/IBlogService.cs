@@ -10,7 +10,7 @@ namespace BlogModule.Services
     public interface IBlogService
     {
         Task<OperationResult> CreateCategory(CreateCategoryCommand command);
-        Task<OperationResult> EditCategory(CreateCategoryCommand command);
+        Task<OperationResult> EditCategory(EditCategoryCommand command);
         Task<OperationResult> DeleteCategory(Guid Id);
         Task<List<BlogCategoryDto>> GetAllCategories();
         Task<BlogCategoryDto> GetCategoryById(Guid Id);
@@ -42,9 +42,9 @@ namespace BlogModule.Services
             throw new NotImplementedException();
         }
 
-        public async Task<OperationResult> EditCategory(CreateCategoryCommand command)
+        public async Task<OperationResult> EditCategory(EditCategoryCommand command)
         {
-            var Category = _mapper.Map<Category>(command);
+            var Category = _CategoryRipository.GetAsync(command.id)
             if (_CategoryRipository.Exists(f => f.Slug == Category.Slug))
                 return OperationResult.Error("Slug Is Exist");
             _CategoryRipository.Add(Category);
