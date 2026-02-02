@@ -3,7 +3,7 @@ using System.Drawing.Drawing2D;
 using System.Drawing.Imaging;
 using System.IO;
 using System.Linq;
-
+using Microsoft.AspNetCore.Http;
 namespace Common.Application
 {
     public static class ImageConvertor

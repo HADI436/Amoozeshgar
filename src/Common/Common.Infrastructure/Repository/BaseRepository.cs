@@ -12,7 +12,7 @@ public class BaseRepository<T, TContext> : IBaseRepository<T> where TContext :Db
     {
         Context = context;
     }
-    public async Task<T?> GetAsync(long id)
+    public async Task<T?> GetAsync(Guid id)
     {
         return await Context.Set<T>().FirstOrDefaultAsync(t => t.Id.Equals(id)); ;
     }
@@ -58,4 +58,6 @@ public class BaseRepository<T, TContext> : IBaseRepository<T> where TContext :Db
     {
         return Context.Set<T>().FirstOrDefault(t => t.Id.Equals(id)); ;
     }
+
+ 
 }

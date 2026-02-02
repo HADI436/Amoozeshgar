@@ -4,7 +4,7 @@ namespace Common.Infrastructure.MediatR;
 
 public class CustomPublisher : ICustomPublisher
 {
-    public CustomPublisher(ServiceFactory serviceFactory)
+    public CustomPublisher(ServiceFactor serviceFactory)
     {
         var serviceFactory1 = serviceFactory;
 

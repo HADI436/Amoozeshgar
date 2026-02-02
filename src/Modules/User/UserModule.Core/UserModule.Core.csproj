@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\..\..\..\..\..\..\..\Downloads\DigiLearn-master\DigiLearn-master\src\Common\Common.Query\Common.Query.csproj" />
+		<ProjectReference Include="..\..\Blog\BlogModule.csproj" />
+		<ProjectReference Include="..\UserModule.Data\UserModule.Data.csproj" />
+	</ItemGroup>
+
+	<!-- این بخش را اضافه کن -->
+	<ItemGroup>
+		<PackageReference Include="AutoMapper" Version="16.0.0" />
+	</ItemGroup>
+
+</Project>
